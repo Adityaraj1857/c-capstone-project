@@ -1,0 +1,17 @@
+
+1 Add  2 List  3 Toggle status  4 Delete  0 Exit
+Choice: Title: Due date (YYYY-MM-DD): Priority (1=high, 2=medium, 3=low): Saved.
+
+1 Add  2 List  3 Toggle status  4 Delete  0 Exit
+Choice: ID | Title | Due | Priority | Status
+1 | Prepare presentation | 2028-02-29 | 1 | Pending
+
+1 Add  2 List  3 Toggle status  4 Delete  0 Exit
+Choice: Task ID: Saved.
+
+1 Add  2 List  3 Toggle status  4 Delete  0 Exit
+Choice: ID | Title | Due | Priority | Status
+1 | Prepare presentation | 2028-02-29 | 1 | Done
+
+1 Add  2 List  3 Toggle status  4 Delete  0 Exit
+Choice: 
